@@ -1,0 +1,138 @@
+# Functional Requirements Document
+
+## 1. Online Pharmacy Management System
+
+The functional requirement document defines the functional behaviour of the online pharmacy management system it is prepared based on the approved business requirement document. It is intended for developers, QA team, project managers and product teams. The document covers user requirements, functional requirements and error handling
+
+## 2. System Overview
+
+This Online Pharmacy Management System includes dashboard, user registration & login and tracking etc. It supports six roles Customers, Pharmacist, Delivery, Agent Admin, IT Department and Payment Gateway
+
+## 3. Functional Requirements
+
+## 3.1 FR1
+
+### 3.1.1 Feature Name
+
+User Login & Registration
+
+### 3.1.2 Who uses it
+
+it is used by customers
+
+### 3.1.3 Inputs
+
+1. User can register with their email ids
+2. User can create a new password while registering
+3. User can login with their email & passwords
+4. User can change their password while logging in
+
+### 3.1.4 Behavior
+
+1. When user logged in they should enter in to homepage
+2. User can change their password while logging in
+
+### 3.1.5 Validations
+
+- Email must be in valid format (contains @ and domain)
+- Password must be minimum 8 characters
+- System shall reject login after 5 failed attempts
+
+### 3.1.6 Success outcome
+
+- User is redirected to dashboard within 2 seconds of valid login
+
+### 3.1.7 Failure outcome
+
+- System displays "Invalid email or password" and does not redirect
+
+## 3.2 FR2
+
+### 3.2.1 Feature Name
+
+Product Grid
+
+### 3.2.2 Who uses it
+
+it is used by customers
+
+### 3.2.3 Inputs
+
+1. User can see all the medicines information in Product Grid
+2. In fact they can search their medicines on the UI
+3. User can check their profile on the dashboard
+
+### 3.2.4 Behaviour
+
+1. Whenever user clicks on any medicine it should open another page and showcase full details of the medicines
+2. A search button should be developed on the UI where user can search for medicines
+
+### 3.2.5 Validations
+
+- Search should only return medicines that match the entered name or category
+- If no matching medicine is found, system shall display, No medicines found for this search
+- Search field shall not accept special characters like @, #, %
+
+### 3.2.6 Success outcome
+
+- Search results are displayed within 1-2 seconds of the user entering a valid medicine name
+
+### 3.2.7 Failure outcome
+
+- System displays "No medicines found" and prompts user to try a different search term
+
+## 4. Non Functional Requirements
+
+### 4.1 NFR1
+
+The ui should work on website, Android & IOS
+
+### 4.2 NFR2
+
+The system can handle concurrent of 500 users
+
+### 4.3 NFR3
+
+The system shall work on all the relevant browsers
+
+### 4.4 NFR4
+
+The system passwords shall be encrypted
+
+### 4.5 NFR5
+
+The system shall maintain 99.9% uptime given the critical nature of medicine availability for customers
+
+### 4.6 NFR6
+
+The application should provide a simple and accessible interface that can be used across supported devices and screen sizes.
+
+## 5. Error Handling
+
+### 5.1 Login Error
+
+If user trying to login with another details an error message should be displayed
+
+### 5.2 Payment Error
+
+If customer didn’t pay the amount and trying to order, an error message should be displayed
+
+### 5.3 Invalid Prescription
+
+If customer upload invalid prescription an error message should be displayed
+
+### 5.4 Invalid Payment Amount
+
+While paying amount if customer didn’t enter valid amount and try to proceed an error message should be displayed
+
+### 5.5 Out of Stock
+
+While the product is in cart and user visited after days and item is out of stock an error message should be displayed
+
+## 6. Business Rules
+
+- User must be logged in
+- User can buy products if they are in stock
+- Online Delivery will be applicable for certain region
+- An email is mandatory while logged in otherwise they can’t logged in
+- Customer can pay only through UPI/Card
