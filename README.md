@@ -51,7 +51,7 @@ export GEMINI_API_KEY="your-key-here"
 python chat.py
 ```
 
-Type `exit` or `quit` to stop. 
+Type `exit` or `quit` to stop.
 
 ## Example
 
@@ -64,7 +64,7 @@ The business objective of the pharmacy application is to develop a new applicati
 Question:-
 Does the application support online payment through UPI?
 Answer:-
-Yes, the application supports payment through UPI. 
+Yes, the application supports payment through UPI.
 
 **Source:** `documents/pharmacy_brd.txt`, Section 9 (Acceptance Criteria) states that users can pay cash through UPI or online.
 **Source:** `documents/pharmacy_frd.txt`, Section 6 (Business Rules) states that customers can pay through UPI/Card.
